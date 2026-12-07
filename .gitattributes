@@ -4,3 +4,5 @@
 /data/** -text
 /outputs/** -text
 /archive/** -text
+/formal_analysis.py -text
+/analysis_figures.py -text
