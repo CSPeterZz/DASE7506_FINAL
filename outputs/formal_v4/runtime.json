@@ -1,0 +1,22 @@
+{
+  "llama_cpp": {
+    "smoke_test_system_fingerprint": "b13024-2ed8d0971",
+    "backend": "Vulkan",
+    "release_asset": "https://github.com/ggml-org/llama.cpp/releases/download/b13024/llama-b13024-bin-win-vulkan-x64.zip",
+    "release_asset_sha256": "7eca536aa65ffae82f83f9a5880ba1d72366c239e43fb3a99be3938e3adf591f",
+    "host": "127.0.0.1",
+    "port": 8080,
+    "context_size_argument": 4096,
+    "context_per_slot": 4096,
+    "slots": 4,
+    "device_argument": "Vulkan0",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+  },
+  "model": {
+    "alias": "Qwen/Qwen3-4B-GGUF:Q4_K_M",
+    "filename": "Qwen3-4B-Q4_K_M.gguf",
+    "hugging_face_snapshot": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5"
+  },
+  "python_version": "3.14.8"
+}

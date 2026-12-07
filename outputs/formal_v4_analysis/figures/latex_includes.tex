@@ -1,0 +1,20 @@
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/accuracy_vs_tokens.pdf}
+\caption{Pooled accuracy and mean total tokens per question over 200 questions from 100 pairs. Bars show marginal 95\% percentile intervals from pair-level bootstrap resampling.}
+\label{fig:v4-accuracy_vs_tokens}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/paired_transitions.pdf}
+\caption{Paired correctness by dataset (100 questions each). Rows are the indicated baseline outcomes and columns are Adaptive Tool outcomes.}
+\label{fig:v4-paired_transitions}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/error_breakdown.pdf}
+\caption{Counts of primary trace categories among incorrect formal V4 answers (100 questions per dataset and method). Priority runs from gold-matching tool result to last-turn length limit, missing valid final, calculator rejection, and other incorrect final. Categories summarize recorded evidence. Categories with zero primary cases are omitted: Calculator rejected an expression.}
+\label{fig:v4-error_breakdown}
+\end{figure*}

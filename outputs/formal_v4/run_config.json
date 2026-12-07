@@ -1,0 +1,564 @@
+{
+  "split": "formal",
+  "limit": null,
+  "pair_ids": [
+    "gsm8k_0290_hard_0214",
+    "gsm8k_0310_hard_0229",
+    "gsm8k_0697_hard_0504",
+    "gsm8k_0821_hard_0598",
+    "gsm8k_0035_hard_1164",
+    "gsm8k_0765_hard_0557",
+    "gsm8k_0268_hard_0196",
+    "gsm8k_0972_hard_0988",
+    "gsm8k_0880_hard_0643",
+    "gsm8k_0951_hard_1297",
+    "gsm8k_1301_hard_0939",
+    "gsm8k_0573_hard_0415",
+    "gsm8k_0292_hard_1019",
+    "gsm8k_0615_hard_0444",
+    "gsm8k_0804_hard_0586",
+    "gsm8k_0374_hard_0277",
+    "gsm8k_1102_hard_0797",
+    "gsm8k_1195_hard_0860",
+    "gsm8k_0007_hard_1142",
+    "gsm8k_1034_hard_0993",
+    "gsm8k_1096_hard_0791",
+    "gsm8k_0215_hard_0155",
+    "gsm8k_0947_hard_0694",
+    "gsm8k_1298_hard_0936",
+    "gsm8k_0460_hard_0336",
+    "gsm8k_1272_hard_0913",
+    "gsm8k_0210_hard_0152",
+    "gsm8k_0286_hard_0210",
+    "gsm8k_1041_hard_0758",
+    "gsm8k_0456_hard_0333",
+    "gsm8k_1305_hard_0943",
+    "gsm8k_0121_hard_0085",
+    "gsm8k_0512_hard_0376",
+    "gsm8k_0129_hard_0091",
+    "gsm8k_0482_hard_0352",
+    "gsm8k_1165_hard_0840",
+    "gsm8k_0464_hard_1288",
+    "gsm8k_0824_hard_0600",
+    "gsm8k_0354_hard_0260",
+    "gsm8k_1097_hard_0792",
+    "gsm8k_0058_hard_0040",
+    "gsm8k_0995_hard_0726",
+    "gsm8k_0630_hard_0457",
+    "gsm8k_0739_hard_0537",
+    "gsm8k_0164_hard_0953",
+    "gsm8k_0510_hard_1214",
+    "gsm8k_0107_hard_1040",
+    "gsm8k_0756_hard_0550",
+    "gsm8k_0396_hard_0294",
+    "gsm8k_1137_hard_1270",
+    "gsm8k_0854_hard_0623",
+    "gsm8k_0843_hard_0613",
+    "gsm8k_1216_hard_1132",
+    "gsm8k_1185_hard_0852",
+    "gsm8k_0485_hard_0354",
+    "gsm8k_0790_hard_1191",
+    "gsm8k_0255_hard_0955",
+    "gsm8k_0956_hard_0699",
+    "gsm8k_0091_hard_0065",
+    "gsm8k_0060_hard_0042",
+    "gsm8k_0897_hard_0658",
+    "gsm8k_0302_hard_0222",
+    "gsm8k_1053_hard_0763",
+    "gsm8k_0391_hard_0292",
+    "gsm8k_0108_hard_1133",
+    "gsm8k_1175_hard_0845",
+    "gsm8k_1293_hard_0931",
+    "gsm8k_1191_hard_0856",
+    "gsm8k_0134_hard_0096",
+    "gsm8k_1248_hard_0896",
+    "gsm8k_1260_hard_0906",
+    "gsm8k_0622_hard_1106",
+    "gsm8k_0863_hard_0628",
+    "gsm8k_1143_hard_0825",
+    "gsm8k_0490_hard_0359",
+    "gsm8k_0219_hard_0158",
+    "gsm8k_0500_hard_1054",
+    "gsm8k_0477_hard_0347",
+    "gsm8k_0279_hard_1047",
+    "gsm8k_0908_hard_0666",
+    "gsm8k_0358_hard_0263",
+    "gsm8k_1282_hard_0922",
+    "gsm8k_0928_hard_0681",
+    "gsm8k_0878_hard_0641",
+    "gsm8k_0094_hard_0067",
+    "gsm8k_0832_hard_0605",
+    "gsm8k_1200_hard_1222",
+    "gsm8k_0229_hard_0168",
+    "gsm8k_0735_hard_0534",
+    "gsm8k_0989_hard_0722",
+    "gsm8k_1312_hard_1078",
+    "gsm8k_0220_hard_0159",
+    "gsm8k_0634_hard_0461",
+    "gsm8k_0511_hard_0375",
+    "gsm8k_0365_hard_0269",
+    "gsm8k_0869_hard_0633",
+    "gsm8k_0935_hard_0685",
+    "gsm8k_0761_hard_1285",
+    "gsm8k_0291_hard_0215",
+    "gsm8k_0932_hard_1012"
+  ],
+  "sample_sha256": "51fde7106ee565783bd688340a64d5eab7ca887758c6b2ee42030da5f44d08b6",
+  "dataset_manifest": {
+    "gsm8k": {
+      "repo": "openai/gsm8k",
+      "config": "main",
+      "split": "test",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "rows": 1319
+    },
+    "gsm_hard": {
+      "repo": "reasoning-machines/gsm-hard",
+      "split": "train",
+      "revision": "960448f73503112d4226baeb8eb41d3fb5ae2506",
+      "rows": 1319
+    },
+    "matching": "Unique normalized GSM-Hard solution() source docstring matched to unique GSM8K question; reject unchanged and unmatched rows.",
+    "matching_status_counts": {
+      "matched": 988,
+      "unchanged_question": 328,
+      "no_match": 2,
+      "missing_docstring": 1
+    },
+    "seed": 42,
+    "pilot_pairs": 20,
+    "formal_pairs": 100,
+    "threshold": "1000",
+    "verified_pairs": 988,
+    "sha256": {
+      "all_verified_pairs.jsonl": "affcefb1d151e7bff8cbbe2870d190b02df45731becc30a0759fa47313fe4382",
+      "formal_pairs.jsonl": "51fde7106ee565783bd688340a64d5eab7ca887758c6b2ee42030da5f44d08b6",
+      "formal_review.csv": "e4f59160a09c0bea489f0f2bc00ed67e90f3ade8a973df53ffc15181d17f5ab1",
+      "pairing_audit.csv": "af36399f88ab78f2a57c5bf8bac98591f95b6a3f875d649186159fe697f2a387",
+      "pilot_pairs.jsonl": "524438e21d5729ac64a934dc41b453752e3c17d206f130056e3fbfc25b912067",
+      "pilot_review.csv": "4ab192ce7c575334f92d9bbe3ac91d92ef6c9b8d9e495f46bfcdbf95e6801222"
+    }
+  },
+  "gold": {
+    "gsm8k_0290_hard_0214": {
+      "gsm8k": "390",
+      "hard": "35061370.0"
+    },
+    "gsm8k_0310_hard_0229": {
+      "gsm8k": "2050",
+      "hard": "3717449.0"
+    },
+    "gsm8k_0697_hard_0504": {
+      "gsm8k": "27",
+      "hard": "57842523.0"
+    },
+    "gsm8k_0821_hard_0598": {
+      "gsm8k": "35",
+      "hard": "4482073.5"
+    },
+    "gsm8k_0035_hard_1164": {
+      "gsm8k": "9",
+      "hard": "14564160.0"
+    },
+    "gsm8k_0765_hard_0557": {
+      "gsm8k": "490",
+      "hard": "15477630.0"
+    },
+    "gsm8k_0268_hard_0196": {
+      "gsm8k": "1375",
+      "hard": "28083565.0"
+    },
+    "gsm8k_0972_hard_0988": {
+      "gsm8k": "120",
+      "hard": "90335490.0"
+    },
+    "gsm8k_0880_hard_0643": {
+      "gsm8k": "10",
+      "hard": "-65728840.0"
+    },
+    "gsm8k_0951_hard_1297": {
+      "gsm8k": "300",
+      "hard": "22258280.0"
+    },
+    "gsm8k_1301_hard_0939": {
+      "gsm8k": "23",
+      "hard": "2796088.0"
+    },
+    "gsm8k_0573_hard_0415": {
+      "gsm8k": "600",
+      "hard": "-228660528.0"
+    },
+    "gsm8k_0292_hard_1019": {
+      "gsm8k": "75",
+      "hard": "145660440.0"
+    },
+    "gsm8k_0615_hard_0444": {
+      "gsm8k": "33",
+      "hard": "10296189.0"
+    },
+    "gsm8k_0804_hard_0586": {
+      "gsm8k": "20",
+      "hard": "72211110.0"
+    },
+    "gsm8k_0374_hard_0277": {
+      "gsm8k": "45",
+      "hard": "3437164.5"
+    },
+    "gsm8k_1102_hard_0797": {
+      "gsm8k": "113",
+      "hard": "-3072042.0"
+    },
+    "gsm8k_1195_hard_0860": {
+      "gsm8k": "320",
+      "hard": "15749992.0"
+    },
+    "gsm8k_0007_hard_1142": {
+      "gsm8k": "160",
+      "hard": "20.0000282711"
+    },
+    "gsm8k_1034_hard_0993": {
+      "gsm8k": "66",
+      "hard": "66.0"
+    },
+    "gsm8k_1096_hard_0791": {
+      "gsm8k": "240",
+      "hard": "828892440.0"
+    },
+    "gsm8k_0215_hard_0155": {
+      "gsm8k": "44",
+      "hard": "377712.375"
+    },
+    "gsm8k_0947_hard_0694": {
+      "gsm8k": "13",
+      "hard": "-3411008.0"
+    },
+    "gsm8k_1298_hard_0936": {
+      "gsm8k": "31",
+      "hard": "898609.5"
+    },
+    "gsm8k_0460_hard_0336": {
+      "gsm8k": "84",
+      "hard": "4083516.0"
+    },
+    "gsm8k_1272_hard_0913": {
+      "gsm8k": "296",
+      "hard": "3333784.0"
+    },
+    "gsm8k_0210_hard_0152": {
+      "gsm8k": "10",
+      "hard": "650579.5"
+    },
+    "gsm8k_0286_hard_0210": {
+      "gsm8k": "90",
+      "hard": "66476740.0"
+    },
+    "gsm8k_1041_hard_0758": {
+      "gsm8k": "101",
+      "hard": "16629575.0"
+    },
+    "gsm8k_0456_hard_0333": {
+      "gsm8k": "78",
+      "hard": "14563406.0"
+    },
+    "gsm8k_1305_hard_0943": {
+      "gsm8k": "2325",
+      "hard": "-8766330.0"
+    },
+    "gsm8k_0121_hard_0085": {
+      "gsm8k": "27",
+      "hard": "2991216.0"
+    },
+    "gsm8k_0512_hard_0376": {
+      "gsm8k": "120",
+      "hard": "114558960.0"
+    },
+    "gsm8k_0129_hard_0091": {
+      "gsm8k": "10000",
+      "hard": "-1382862000.0"
+    },
+    "gsm8k_0482_hard_0352": {
+      "gsm8k": "26",
+      "hard": "4633315.0"
+    },
+    "gsm8k_1165_hard_0840": {
+      "gsm8k": "1248",
+      "hard": "14973447.84"
+    },
+    "gsm8k_0464_hard_1288": {
+      "gsm8k": "6",
+      "hard": "5250967.0"
+    },
+    "gsm8k_0824_hard_0600": {
+      "gsm8k": "52",
+      "hard": "103273332.0"
+    },
+    "gsm8k_0354_hard_0260": {
+      "gsm8k": "45",
+      "hard": "28037.0"
+    },
+    "gsm8k_1097_hard_0792": {
+      "gsm8k": "480",
+      "hard": "14532132.0"
+    },
+    "gsm8k_0058_hard_0040": {
+      "gsm8k": "57",
+      "hard": "8778902.0"
+    },
+    "gsm8k_0995_hard_0726": {
+      "gsm8k": "12",
+      "hard": "-5420616.0"
+    },
+    "gsm8k_0630_hard_0457": {
+      "gsm8k": "10",
+      "hard": "561161.7000000001"
+    },
+    "gsm8k_0739_hard_0537": {
+      "gsm8k": "98",
+      "hard": "235728136.0"
+    },
+    "gsm8k_0164_hard_0953": {
+      "gsm8k": "15",
+      "hard": "-8089886.0"
+    },
+    "gsm8k_0510_hard_1214": {
+      "gsm8k": "525",
+      "hard": "132079517.5"
+    },
+    "gsm8k_0107_hard_1040": {
+      "gsm8k": "3",
+      "hard": "-8612063.0"
+    },
+    "gsm8k_0756_hard_0550": {
+      "gsm8k": "22",
+      "hard": "2946716.6666666665"
+    },
+    "gsm8k_0396_hard_0294": {
+      "gsm8k": "3",
+      "hard": "3734959.666666666"
+    },
+    "gsm8k_1137_hard_1270": {
+      "gsm8k": "68",
+      "hard": "-3577870.0"
+    },
+    "gsm8k_0854_hard_0623": {
+      "gsm8k": "144",
+      "hard": "28226616.0"
+    },
+    "gsm8k_0843_hard_0613": {
+      "gsm8k": "19",
+      "hard": "-2676533.0"
+    },
+    "gsm8k_1216_hard_1132": {
+      "gsm8k": "20",
+      "hard": "7199289.0"
+    },
+    "gsm8k_1185_hard_0852": {
+      "gsm8k": "6",
+      "hard": "7362938.25"
+    },
+    "gsm8k_0485_hard_0354": {
+      "gsm8k": "220",
+      "hard": "14245351.0"
+    },
+    "gsm8k_0790_hard_1191": {
+      "gsm8k": "108",
+      "hard": "2047414.7999999996"
+    },
+    "gsm8k_0255_hard_0955": {
+      "gsm8k": "192",
+      "hard": "698972.0"
+    },
+    "gsm8k_0956_hard_0699": {
+      "gsm8k": "1",
+      "hard": "-391748.3333333333"
+    },
+    "gsm8k_0091_hard_0065": {
+      "gsm8k": "28",
+      "hard": "16684173.0"
+    },
+    "gsm8k_0060_hard_0042": {
+      "gsm8k": "17",
+      "hard": "5186630.6"
+    },
+    "gsm8k_0897_hard_0658": {
+      "gsm8k": "1",
+      "hard": "4140174.0"
+    },
+    "gsm8k_0302_hard_0222": {
+      "gsm8k": "15",
+      "hard": "4083344.0"
+    },
+    "gsm8k_1053_hard_0763": {
+      "gsm8k": "55",
+      "hard": "15277435.0"
+    },
+    "gsm8k_0391_hard_0292": {
+      "gsm8k": "15",
+      "hard": "852828.6363636367"
+    },
+    "gsm8k_0108_hard_1133": {
+      "gsm8k": "50",
+      "hard": "2909086.5"
+    },
+    "gsm8k_1175_hard_0845": {
+      "gsm8k": "16",
+      "hard": "13117085.0"
+    },
+    "gsm8k_1293_hard_0931": {
+      "gsm8k": "140000",
+      "hard": "138138168.0"
+    },
+    "gsm8k_1191_hard_0856": {
+      "gsm8k": "100",
+      "hard": "7525974.0"
+    },
+    "gsm8k_0134_hard_0096": {
+      "gsm8k": "720",
+      "hard": "426697344.0"
+    },
+    "gsm8k_1248_hard_0896": {
+      "gsm8k": "750",
+      "hard": "2062213125.0"
+    },
+    "gsm8k_1260_hard_0906": {
+      "gsm8k": "5",
+      "hard": "0.0000041159"
+    },
+    "gsm8k_0622_hard_1106": {
+      "gsm8k": "7",
+      "hard": "4190719.0"
+    },
+    "gsm8k_0863_hard_0628": {
+      "gsm8k": "110",
+      "hard": "19866270.0"
+    },
+    "gsm8k_1143_hard_0825": {
+      "gsm8k": "300",
+      "hard": "241125000.0"
+    },
+    "gsm8k_0490_hard_0359": {
+      "gsm8k": "4",
+      "hard": "0.0000019752"
+    },
+    "gsm8k_0219_hard_0158": {
+      "gsm8k": "54",
+      "hard": "-4930258.5"
+    },
+    "gsm8k_0500_hard_1054": {
+      "gsm8k": "16",
+      "hard": "716608.5"
+    },
+    "gsm8k_0477_hard_0347": {
+      "gsm8k": "20",
+      "hard": "-6133552.0"
+    },
+    "gsm8k_0279_hard_1047": {
+      "gsm8k": "6",
+      "hard": "8882014.0"
+    },
+    "gsm8k_0908_hard_0666": {
+      "gsm8k": "14",
+      "hard": "5697664.0"
+    },
+    "gsm8k_0358_hard_0263": {
+      "gsm8k": "20",
+      "hard": "-143650.0"
+    },
+    "gsm8k_1282_hard_0922": {
+      "gsm8k": "12",
+      "hard": "9679418.666666666"
+    },
+    "gsm8k_0928_hard_0681": {
+      "gsm8k": "60",
+      "hard": "1837769.0"
+    },
+    "gsm8k_0878_hard_0641": {
+      "gsm8k": "5",
+      "hard": "7722476.0"
+    },
+    "gsm8k_0094_hard_0067": {
+      "gsm8k": "348",
+      "hard": "51204384.0"
+    },
+    "gsm8k_0832_hard_0605": {
+      "gsm8k": "42",
+      "hard": "7773134.6"
+    },
+    "gsm8k_1200_hard_1222": {
+      "gsm8k": "8",
+      "hard": "2467914.0"
+    },
+    "gsm8k_0229_hard_0168": {
+      "gsm8k": "21",
+      "hard": "1002636.9500000002"
+    },
+    "gsm8k_0735_hard_0534": {
+      "gsm8k": "50",
+      "hard": "1643531.4999999998"
+    },
+    "gsm8k_0989_hard_0722": {
+      "gsm8k": "45",
+      "hard": "30.0002184164"
+    },
+    "gsm8k_1312_hard_1078": {
+      "gsm8k": "180",
+      "hard": "228137610.0"
+    },
+    "gsm8k_0220_hard_0159": {
+      "gsm8k": "70",
+      "hard": "7530960.0"
+    },
+    "gsm8k_0634_hard_0461": {
+      "gsm8k": "14",
+      "hard": "1850572.0"
+    },
+    "gsm8k_0511_hard_0375": {
+      "gsm8k": "110",
+      "hard": "-9963054.0"
+    },
+    "gsm8k_0365_hard_0269": {
+      "gsm8k": "18",
+      "hard": "29506470.0"
+    },
+    "gsm8k_0869_hard_0633": {
+      "gsm8k": "500",
+      "hard": "-3138685400.0"
+    },
+    "gsm8k_0935_hard_0685": {
+      "gsm8k": "64800",
+      "hard": "27147281760.0"
+    },
+    "gsm8k_0761_hard_1285": {
+      "gsm8k": "27",
+      "hard": "1103589.0"
+    },
+    "gsm8k_0291_hard_0215": {
+      "gsm8k": "2",
+      "hard": "-24174.0"
+    },
+    "gsm8k_0932_hard_1012": {
+      "gsm8k": "24",
+      "hard": "16389254.0"
+    }
+  },
+  "model": "Qwen/Qwen3-4B-GGUF:Q4_K_M",
+  "base_url": "http://127.0.0.1:8080/v1",
+  "seed": 42,
+  "temperature": 0.0,
+  "max_tokens_per_call": 512,
+  "max_tool_calls": 2,
+  "format_repair_budget": 1,
+  "thinking_mode": "Qwen /no_think every user turn",
+  "threshold": "1000",
+  "absolute_tolerance": "0.000001",
+  "relative_tolerance": "1E-15",
+  "prompts": {
+    "base": "Solve the math word problem step by step. Give brief calculations.",
+    "tool": "You may use an external calculator at most twice. This is a turn-based dialogue.\nAt the end of THIS turn choose exactly ONE action:\n- CALC: <arithmetic expression> requests a calculator result. STOP immediately after that line.\n- FINAL: <number> submits your final answer and ends the task.\nNever write both actions in the same response. Do not write an Observation yourself or guess a tool result.\nFor a CALC action, use only numbers, +, -, *, / and parentheses, without commas or variables.\nThe program will return the actual result in the next user message. Use only that result as the Observation.\nFor a FINAL action, use a plain number without units. Use the calculator when it would help with arithmetic.",
+    "no_tool": "Your last line must be FINAL: <number>. Use a plain number, without a unit.\nIf a calculator is available, you may use it. Otherwise calculate yourself.\nNo external calculator is available. Calculate yourself.",
+    "final_after_tool": "The calculator budget is exhausted. Do not output CALC or another Observation.\nUse the real calculator results already supplied in user messages and finish with exactly one last line:\nFINAL: <number>\nUse a plain number without units."
+  },
+  "protocol": "v3 canonical or CAL alias, numeric colon-less CAL, explicit inline action after sentence boundary, discard guessed equation RHS; first CALC is a hard boundary; strict final numeric scoring",
+  "routing_number_pattern": "(?<![\\w.])[-+]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?(?!\\d|,\\d{3})",
+  "runner_sha256": "71a800c0980d2c1e62ead7d31edb672640ce9ef72cfa18d3a516281c53a1e653"
+}

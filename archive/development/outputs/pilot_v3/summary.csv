@@ -1,0 +1,7 @@
+﻿version,method,planned,completed,status,correct,accuracy_pct,avg_total_tokens,avg_prompt_tokens,avg_completion_tokens,tool_call_rate_pct,tool_open_rate_pct,avg_tool_calls,avg_llm_calls,avg_latency_sec,unparseable_or_other_failure,calculator_errors,protocol_recoveries,action_normalizations
+gsm8k,no_tool,20,20,complete,19,95.0,277.2,140.75,136.45,0.0,0.0,0.0,1.0,1.026016,0,0,0,0
+gsm8k,always_tool,20,20,complete,19,95.0,593.2,456.05,137.15,50.0,100.0,0.55,1.55,1.084536,0,0,2,11
+gsm8k,adaptive_tool,20,20,complete,19,95.0,340.5,202.7,137.8,10.0,15.0,0.1,1.1,1.04341,0,0,0,2
+hard,no_tool,20,20,complete,12,60.0,471.05,206.95,264.1,0.0,0.0,0.0,1.1,1.984654,1,0,0,0
+hard,always_tool,20,20,complete,12,60.0,870.0,668.5,201.5,80.0,100.0,0.95,1.95,1.578129,0,0,1,16
+hard,adaptive_tool,20,20,complete,12,60.0,864.2,662.85,201.35,80.0,95.0,0.95,1.95,1.586899,0,0,1,16

@@ -1,0 +1,56 @@
+{
+  "request": {
+    "model": "Qwen/Qwen3-4B-GGUF:Q4_K_M",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Solve the math word problem step by step. End with FINAL: <number>."
+      },
+      {
+        "role": "user",
+        "content": "There are 7 boxes of 12 pencils each. 9 pencils are removed. How many remain? /no_think"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 384,
+    "stream": false
+  },
+  "latency_sec": 2.194,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "We start with 7 boxes, each containing 12 pencils:\n\n$$\n7 \\times 12 = 84 \\text{ pencils}\n$$\n\nThen, 9 pencils are removed:\n\n$$\n84 - 9 = 75\n$$\n\n**Final:** 75"
+        }
+      }
+    ],
+    "created": 1796630263,
+    "model": "Qwen/Qwen3-4B-GGUF:Q4_K_M",
+    "system_fingerprint": "b13024-2ed8d0971",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 66,
+      "prompt_tokens": 56,
+      "total_tokens": 122,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-Zd10vlFvDLZt3ecbAozE126DWrPQBxYZ",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 56,
+      "prompt_ms": 1326.809,
+      "prompt_per_token_ms": 23.693017857142856,
+      "prompt_per_second": 42.206527088676665,
+      "predicted_n": 66,
+      "predicted_ms": 851.488,
+      "predicted_per_token_ms": 13.099815384615386,
+      "predicted_per_second": 76.33695366229472
+    }
+  },
+  "expected_answer": "75"
+}

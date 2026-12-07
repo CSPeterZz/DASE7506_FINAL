@@ -1,0 +1,6 @@
+﻿version,contrast,accuracy_delta_pp,avg_total_token_delta,wrong_to_correct,correct_to_wrong
+gsm8k,always_tool minus no_tool,-20.0,351.3,1,5
+gsm8k,adaptive_tool minus always_tool,15.0,-287.2,4,1
+hard,always_tool minus no_tool,-30.0,355.3,0,6
+hard,adaptive_tool minus always_tool,0.0,0.4,0,0
+hard_minus_gsm8k,difference_in_calculator_accuracy_gain,-10.0,,,

@@ -1,0 +1,10 @@
+﻿dataset,policy,n_questions,tool_open_n,tool_open_pct,accuracy_pct,avg_total_tokens,random_accuracy_q025_pct,random_accuracy_q975_pct,random_p_at_least_adaptive_replay
+gsm8k,random_fixed_k_expected,100,7,7.0,89.65,294.9236,88.0,91.0,
+gsm8k,adaptive_offline_replay,100,7,7.0,90.0,296.34,,,0.6138286252831224
+gsm8k,adaptive_actual,100,7,7.0,89.0,301.59,,,
+hard,random_fixed_k_expected,100,100,100.0,38.0,738.5,38.0,38.0,
+hard,adaptive_offline_replay,100,100,100.0,38.0,738.5,,,1.0
+hard,adaptive_actual,100,100,100.0,36.0,734.15,,,
+pooled,random_fixed_k_expected,200,107,53.5,63.825,516.7118,63.0,64.5,
+pooled,adaptive_offline_replay,200,107,53.5,64.0,517.42,,,0.6138286252831224
+pooled,adaptive_actual,200,107,53.5,62.5,517.87,,,

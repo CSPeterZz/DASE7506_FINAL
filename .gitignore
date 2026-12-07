@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.gguf
+
+# Per-solve files duplicate the merged JSONL in the release.
+/outputs/*/records/
+/archive/**/records/
+# Local reruns and temporary output.
+/outputs/reproduced*/
+/outputs/*smoke*/
+*.tmp

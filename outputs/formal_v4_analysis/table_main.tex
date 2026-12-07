@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llrrr}
+\toprule
+Dataset & Method & Acc. (\%) & 95\% CI & Tokens \\
+\midrule
+GSM8K & No Tool & 90.0 & [84.0, 95.0] & 277.5 \\
+GSM8K & Always Tool & 85.0 & [78.0, 92.0] & 526.9 \\
+GSM8K & Adaptive Tool & 89.0 & [83.0, 95.0] & 301.6 \\
+GSM-Hard & No Tool & 37.0 & [28.0, 46.0] & 490.2 \\
+GSM-Hard & Always Tool & 38.0 & [29.0, 48.0] & 738.5 \\
+GSM-Hard & Adaptive Tool & 36.0 & [27.0, 45.0] & 734.1 \\
+Pooled & No Tool & 63.5 & [58.0, 69.5] & 383.8 \\
+Pooled & Always Tool & 61.5 & [55.0, 68.0] & 632.7 \\
+Pooled & Adaptive Tool & 62.5 & [57.0, 68.0] & 517.9 \\
+\bottomrule
+\end{tabular}
+\caption{Formal V4 results on 100 question pairs. Dataset rows contain 100 questions and pooled rows contain 200. Accuracy intervals use 20,000 pair-level bootstrap draws.}
+\label{tab:v4-results}
+\end{table}

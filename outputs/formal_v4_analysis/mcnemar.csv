@@ -1,0 +1,10 @@
+﻿dataset,reference,method,test,n_pairs,n_questions,wrong_to_wrong,wrong_to_correct,correct_to_wrong,correct_to_correct,p_two_sided
+gsm8k,no_tool,always_tool,exact_mcnemar,100,100,7,3,8,82,0.2265625
+gsm8k,no_tool,adaptive_tool,exact_mcnemar,100,100,10,0,1,89,1.0
+gsm8k,always_tool,adaptive_tool,exact_mcnemar,100,100,7,8,4,81,0.3876953125
+hard,no_tool,always_tool,exact_mcnemar,100,100,51,12,11,26,1.0
+hard,no_tool,adaptive_tool,exact_mcnemar,100,100,53,10,11,26,1.0
+hard,always_tool,adaptive_tool,exact_mcnemar,100,100,62,0,2,36,0.5
+pooled,no_tool,always_tool,exact_pair_block_sign_flip,100,200,58,15,19,108,0.6292746625840664
+pooled,no_tool,adaptive_tool,exact_pair_block_sign_flip,100,200,63,10,12,115,0.8318119049072266
+pooled,always_tool,adaptive_tool,exact_pair_block_sign_flip,100,200,69,8,6,117,0.7744140625

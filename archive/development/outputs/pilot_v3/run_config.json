@@ -1,0 +1,163 @@
+{
+  "split": "pilot",
+  "limit": null,
+  "pair_ids": [
+    "gsm8k_0868_hard_0632",
+    "gsm8k_0146_hard_0106",
+    "gsm8k_0033_hard_1007",
+    "gsm8k_1013_hard_0739",
+    "gsm8k_0370_hard_0273",
+    "gsm8k_0327_hard_1043",
+    "gsm8k_0295_hard_0217",
+    "gsm8k_0189_hard_0134",
+    "gsm8k_1004_hard_0731",
+    "gsm8k_0135_hard_0097",
+    "gsm8k_0919_hard_0675",
+    "gsm8k_1010_hard_0737",
+    "gsm8k_1223_hard_0880",
+    "gsm8k_0748_hard_0544",
+    "gsm8k_0116_hard_0081",
+    "gsm8k_0805_hard_0587",
+    "gsm8k_0576_hard_0418",
+    "gsm8k_0043_hard_0029",
+    "gsm8k_0041_hard_1008",
+    "gsm8k_0124_hard_1165"
+  ],
+  "sample_sha256": "524438e21d5729ac64a934dc41b453752e3c17d206f130056e3fbfc25b912067",
+  "dataset_manifest": {
+    "gsm8k": {
+      "repo": "openai/gsm8k",
+      "config": "main",
+      "split": "test",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "rows": 1319
+    },
+    "gsm_hard": {
+      "repo": "reasoning-machines/gsm-hard",
+      "split": "train",
+      "revision": "960448f73503112d4226baeb8eb41d3fb5ae2506",
+      "rows": 1319
+    },
+    "matching": "Unique normalized GSM-Hard solution() source docstring matched to unique GSM8K question; reject unchanged and unmatched rows.",
+    "matching_status_counts": {
+      "matched": 988,
+      "unchanged_question": 328,
+      "no_match": 2,
+      "missing_docstring": 1
+    },
+    "seed": 42,
+    "pilot_pairs": 20,
+    "formal_pairs": 100,
+    "threshold": "1000",
+    "verified_pairs": 988,
+    "sha256": {
+      "all_verified_pairs.jsonl": "affcefb1d151e7bff8cbbe2870d190b02df45731becc30a0759fa47313fe4382",
+      "formal_pairs.jsonl": "51fde7106ee565783bd688340a64d5eab7ca887758c6b2ee42030da5f44d08b6",
+      "formal_review.csv": "e4f59160a09c0bea489f0f2bc00ed67e90f3ade8a973df53ffc15181d17f5ab1",
+      "pairing_audit.csv": "af36399f88ab78f2a57c5bf8bac98591f95b6a3f875d649186159fe697f2a387",
+      "pilot_pairs.jsonl": "524438e21d5729ac64a934dc41b453752e3c17d206f130056e3fbfc25b912067",
+      "pilot_review.csv": "4ab192ce7c575334f92d9bbe3ac91d92ef6c9b8d9e495f46bfcdbf95e6801222"
+    }
+  },
+  "gold": {
+    "gsm8k_0868_hard_0632": {
+      "gsm8k": "15",
+      "hard": "283872.5"
+    },
+    "gsm8k_0146_hard_0106": {
+      "gsm8k": "2125",
+      "hard": "4375557.75"
+    },
+    "gsm8k_0033_hard_1007": {
+      "gsm8k": "70",
+      "hard": "3532208.0"
+    },
+    "gsm8k_1013_hard_0739": {
+      "gsm8k": "2",
+      "hard": "1986.6894"
+    },
+    "gsm8k_0370_hard_0273": {
+      "gsm8k": "320",
+      "hard": "6532906.4"
+    },
+    "gsm8k_0327_hard_1043": {
+      "gsm8k": "31",
+      "hard": "6394184.0"
+    },
+    "gsm8k_0295_hard_0217": {
+      "gsm8k": "370",
+      "hard": "14597880.0"
+    },
+    "gsm8k_0189_hard_0134": {
+      "gsm8k": "34",
+      "hard": "2901807.8333333335"
+    },
+    "gsm8k_1004_hard_0731": {
+      "gsm8k": "8",
+      "hard": "15.9999721901"
+    },
+    "gsm8k_0135_hard_0097": {
+      "gsm8k": "40",
+      "hard": "8609812.0"
+    },
+    "gsm8k_0919_hard_0675": {
+      "gsm8k": "90",
+      "hard": "9189480.000000002"
+    },
+    "gsm8k_1010_hard_0737": {
+      "gsm8k": "5",
+      "hard": "3859583.0"
+    },
+    "gsm8k_1223_hard_0880": {
+      "gsm8k": "8",
+      "hard": "20.0"
+    },
+    "gsm8k_0748_hard_0544": {
+      "gsm8k": "336",
+      "hard": "5023266.0"
+    },
+    "gsm8k_0116_hard_0081": {
+      "gsm8k": "42",
+      "hard": "2944943.75"
+    },
+    "gsm8k_0805_hard_0587": {
+      "gsm8k": "1170",
+      "hard": "3841739.2"
+    },
+    "gsm8k_0576_hard_0418": {
+      "gsm8k": "11232",
+      "hard": "7165593864.0"
+    },
+    "gsm8k_0043_hard_0029": {
+      "gsm8k": "48",
+      "hard": "0.0016791648"
+    },
+    "gsm8k_0041_hard_1008": {
+      "gsm8k": "200",
+      "hard": "1499466200.0"
+    },
+    "gsm8k_0124_hard_1165": {
+      "gsm8k": "10",
+      "hard": "-2036528.0"
+    }
+  },
+  "model": "Qwen/Qwen3-4B-GGUF:Q4_K_M",
+  "base_url": "http://127.0.0.1:8080/v1",
+  "seed": 42,
+  "temperature": 0.0,
+  "max_tokens_per_call": 512,
+  "max_tool_calls": 2,
+  "format_repair_budget": 1,
+  "thinking_mode": "Qwen /no_think every user turn",
+  "threshold": "1000",
+  "absolute_tolerance": "0.000001",
+  "relative_tolerance": "1E-15",
+  "prompts": {
+    "base": "Solve the math word problem step by step. Give brief calculations.",
+    "tool": "You may use an external calculator at most twice. This is a turn-based dialogue.\nAt the end of THIS turn choose exactly ONE action:\n- CALC: <arithmetic expression> requests a calculator result. STOP immediately after that line.\n- FINAL: <number> submits your final answer and ends the task.\nNever write both actions in the same response. Do not write an Observation yourself or guess a tool result.\nFor a CALC action, use only numbers, +, -, *, / and parentheses, without commas or variables.\nThe program will return the actual result in the next user message. Use only that result as the Observation.\nFor a FINAL action, use a plain number without units. Use the calculator when it would help with arithmetic.",
+    "no_tool": "Your last line must be FINAL: <number>. Use a plain number, without a unit.\nIf a calculator is available, you may use it. Otherwise calculate yourself.\nNo external calculator is available. Calculate yourself.",
+    "final_after_tool": "The calculator budget is exhausted. Do not output CALC or another Observation.\nUse the real calculator results already supplied in user messages and finish with exactly one last line:\nFINAL: <number>\nUse a plain number without units."
+  },
+  "protocol": "v3 canonical or CAL alias, numeric colon-less CAL, explicit inline action after sentence boundary, discard guessed equation RHS; first CALC is a hard boundary; strict final numeric scoring",
+  "runner_sha256": "695ab66ba01cbca6be812912ab4b6704b151560523714a341696a9e9de5745b5"
+}

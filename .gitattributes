@@ -1,0 +1,6 @@
+# Preserve the exact bytes used by the run and data manifests.
+/experiment_v4.py -text
+/archive/v3/experiment_v3.py -text
+/data/** -text
+/outputs/** -text
+/archive/** -text

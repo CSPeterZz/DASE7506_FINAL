@@ -1,0 +1,4 @@
+﻿dataset,method,n_pairs,n_questions,correct,accuracy_pct,avg_total_tokens,tool_open_n,tool_open_pct,tool_called_n,tool_called_pct
+pooled,no_tool,100,200,127,63.5,383.835,0,0.0,0,0.0
+pooled,always_tool,100,200,123,61.5,632.72,200,100.0,132,66.0
+pooled,adaptive_tool,100,200,125,62.5,517.87,107,53.5,88,44.0

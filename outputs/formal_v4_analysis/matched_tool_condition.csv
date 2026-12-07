@@ -1,0 +1,4 @@
+﻿dataset,matched_questions,initial_request_mismatches,prediction_mismatches,correctness_mismatches
+gsm8k,100,0,2,1
+hard,100,0,3,2
+pooled,200,0,5,3

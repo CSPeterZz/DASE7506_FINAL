@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{llrrr}
+\toprule
+Dataset & Contrast & $W\to C$ & $C\to W$ & $p$ \\
+\midrule
+GSM8K & No Tool $\to$ Always Tool & 3 & 8 & 0.2266 \\
+GSM8K & No Tool $\to$ Adaptive Tool & 0 & 1 & 1.0000 \\
+GSM8K & Always Tool $\to$ Adaptive Tool & 8 & 4 & 0.3877 \\
+GSM-Hard & No Tool $\to$ Always Tool & 12 & 11 & 1.0000 \\
+GSM-Hard & No Tool $\to$ Adaptive Tool & 10 & 11 & 1.0000 \\
+GSM-Hard & Always Tool $\to$ Adaptive Tool & 0 & 2 & 0.5000 \\
+Pooled & No Tool $\to$ Always Tool & 15 & 19 & 0.6293 \\
+Pooled & No Tool $\to$ Adaptive Tool & 10 & 12 & 0.8318 \\
+Pooled & Always Tool $\to$ Adaptive Tool & 8 & 6 & 0.7744 \\
+\bottomrule
+\end{tabular}
+\caption{Paired correctness transitions and two-sided exploratory tests. Dataset rows use exact McNemar tests. Pooled rows use an exact sign-flip test with one shared label swap per question pair. Reported $p$-values are unadjusted.}
+\label{tab:v4-paired}
+\end{table*}

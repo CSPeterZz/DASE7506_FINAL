@@ -1,0 +1,35 @@
+{
+  "gsm8k": {
+    "repo": "openai/gsm8k",
+    "config": "main",
+    "split": "test",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "rows": 1319
+  },
+  "gsm_hard": {
+    "repo": "reasoning-machines/gsm-hard",
+    "split": "train",
+    "revision": "960448f73503112d4226baeb8eb41d3fb5ae2506",
+    "rows": 1319
+  },
+  "matching": "Unique normalized GSM-Hard solution() source docstring matched to unique GSM8K question; reject unchanged and unmatched rows.",
+  "matching_status_counts": {
+    "matched": 988,
+    "unchanged_question": 328,
+    "no_match": 2,
+    "missing_docstring": 1
+  },
+  "seed": 42,
+  "pilot_pairs": 20,
+  "formal_pairs": 100,
+  "threshold": "1000",
+  "verified_pairs": 988,
+  "sha256": {
+    "all_verified_pairs.jsonl": "affcefb1d151e7bff8cbbe2870d190b02df45731becc30a0759fa47313fe4382",
+    "formal_pairs.jsonl": "51fde7106ee565783bd688340a64d5eab7ca887758c6b2ee42030da5f44d08b6",
+    "formal_review.csv": "e4f59160a09c0bea489f0f2bc00ed67e90f3ade8a973df53ffc15181d17f5ab1",
+    "pairing_audit.csv": "af36399f88ab78f2a57c5bf8bac98591f95b6a3f875d649186159fe697f2a387",
+    "pilot_pairs.jsonl": "524438e21d5729ac64a934dc41b453752e3c17d206f130056e3fbfc25b912067",
+    "pilot_review.csv": "4ab192ce7c575334f92d9bbe3ac91d92ef6c9b8d9e495f46bfcdbf95e6801222"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "split": "pilot",
+  "limit": 1,
+  "pair_ids": [
+    "gsm8k_0868_hard_0632"
+  ],
+  "sample_sha256": "524438e21d5729ac64a934dc41b453752e3c17d206f130056e3fbfc25b912067",
+  "dataset_manifest": {
+    "gsm8k": {
+      "repo": "openai/gsm8k",
+      "config": "main",
+      "split": "test",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "rows": 1319
+    },
+    "gsm_hard": {
+      "repo": "reasoning-machines/gsm-hard",
+      "split": "train",
+      "revision": "960448f73503112d4226baeb8eb41d3fb5ae2506",
+      "rows": 1319
+    },
+    "matching": "Unique normalized GSM-Hard solution() source docstring matched to unique GSM8K question; reject unchanged and unmatched rows.",
+    "matching_status_counts": {
+      "matched": 988,
+      "unchanged_question": 328,
+      "no_match": 2,
+      "missing_docstring": 1
+    },
+    "seed": 42,
+    "pilot_pairs": 20,
+    "formal_pairs": 100,
+    "threshold": "1000",
+    "verified_pairs": 988,
+    "sha256": {
+      "all_verified_pairs.jsonl": "affcefb1d151e7bff8cbbe2870d190b02df45731becc30a0759fa47313fe4382",
+      "formal_pairs.jsonl": "51fde7106ee565783bd688340a64d5eab7ca887758c6b2ee42030da5f44d08b6",
+      "formal_review.csv": "e4f59160a09c0bea489f0f2bc00ed67e90f3ade8a973df53ffc15181d17f5ab1",
+      "pairing_audit.csv": "af36399f88ab78f2a57c5bf8bac98591f95b6a3f875d649186159fe697f2a387",
+      "pilot_pairs.jsonl": "524438e21d5729ac64a934dc41b453752e3c17d206f130056e3fbfc25b912067",
+      "pilot_review.csv": "4ab192ce7c575334f92d9bbe3ac91d92ef6c9b8d9e495f46bfcdbf95e6801222"
+    }
+  },
+  "gold": {
+    "gsm8k_0868_hard_0632": {
+      "gsm8k": "15",
+      "hard": "283872.5"
+    }
+  },
+  "model": "Qwen/Qwen3-4B-GGUF:Q4_K_M",
+  "base_url": "http://127.0.0.1:8080/v1",
+  "seed": 42,
+  "temperature": 0.0,
+  "max_tokens_per_call": 512,
+  "max_tool_calls": 2,
+  "format_repair_budget": 1,
+  "thinking_mode": "Qwen /no_think every user turn",
+  "threshold": "1000",
+  "absolute_tolerance": "0.000001",
+  "relative_tolerance": "1E-15",
+  "prompts": {
+    "base": "Solve the math word problem step by step. Give brief calculations.\nYour last line must be FINAL: <number>. Use a plain number, without a unit.\nIf a calculator is available, you may use it. Otherwise calculate yourself.",
+    "tool": "You have a calculator with a budget of two calls.\nTo request a calculation, write a brief explanation and end with exactly one line:\nCALC: 20 - 5 * 2\nUse only numbers, +, -, *, / and parentheses. No variables or commas.\nAfter CALC you must stop and wait for an Observation. Do not invent the result.\nWhen ready, end with exactly one FINAL: <number> line instead of CALC.",
+    "no_tool": "No external calculator is available. Calculate yourself."
+  },
+  "runner_sha256": "4d7969b8799b59ef82ff600a97f6231aafa952790b1d5fb4943e1c3477b7a548"
+}

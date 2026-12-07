@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llrrr}
+\toprule
+Dataset & Policy & Open (\%) & Acc. (\%) & Tokens \\
+\midrule
+GSM8K & Random (expected) & 7.0 & 89.65 & 294.92 \\
+GSM8K & Adaptive (replay) & 7.0 & 90.00 & 296.34 \\
+GSM8K & Adaptive (actual) & 7.0 & 89.00 & 301.59 \\
+GSM-Hard & Random (expected) & 100.0 & 38.00 & 738.50 \\
+GSM-Hard & Adaptive (replay) & 100.0 & 38.00 & 738.50 \\
+GSM-Hard & Adaptive (actual) & 100.0 & 36.00 & 734.15 \\
+Pooled & Random (expected) & 53.5 & 63.83 & 516.71 \\
+Pooled & Adaptive (replay) & 53.5 & 64.00 & 517.42 \\
+Pooled & Adaptive (actual) & 53.5 & 62.50 & 517.87 \\
+\bottomrule
+\end{tabular}
+\caption{Random routing uses the same exact number of tool-open questions as Adaptive Tool in each dataset. Random and Adaptive replay select saved baseline answers. Adaptive actual uses the separately logged V4 run.}
+\label{tab:v4-routing}
+\end{table}

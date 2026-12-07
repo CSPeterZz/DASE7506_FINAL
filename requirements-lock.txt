@@ -1,0 +1,39 @@
+# Exact installed package versions extracted from the uploaded Windows Python 3.14.8 environment.
+# Installer version recorded separately: pip==26.3
+# Reinstallation against a package index has not been tested in this environment.
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiosignal==1.4.0
+anyio==4.16.0
+attrs==26.1.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+colorama==0.4.6
+datasets==4.8.4
+dill==0.4.1
+filelock==4.3.3
+frozenlist==1.8.0
+fsspec==2026.2.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httpx==0.29.0
+huggingface_hub==1.33.0
+idna==3.21
+multidict==7.2.1
+multiprocess==0.70.19
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+propcache==0.5.4
+pyarrow==26.0.1
+python-dateutil==4.0.0
+PyYAML==6.0.4
+requests==2.34.2
+tqdm==4.70.1
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+xxhash==4.1.0
+yarl==1.25.1

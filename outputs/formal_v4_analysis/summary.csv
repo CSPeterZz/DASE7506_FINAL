@@ -1,0 +1,10 @@
+﻿dataset,method,n_pairs,n_questions,correct,accuracy_pct,avg_total_tokens,tool_open_n,tool_open_pct,tool_called_n,tool_called_pct
+gsm8k,no_tool,100,100,90,90.0,277.46,0,0.0,0,0.0
+gsm8k,always_tool,100,100,85,85.0,526.94,100,100.0,50,50.0
+gsm8k,adaptive_tool,100,100,89,89.0,301.59,7,7.0,6,6.0
+hard,no_tool,100,100,37,37.0,490.21,0,0.0,0,0.0
+hard,always_tool,100,100,38,38.0,738.5,100,100.0,82,82.0
+hard,adaptive_tool,100,100,36,36.0,734.15,100,100.0,82,82.0
+pooled,no_tool,100,200,127,63.5,383.835,0,0.0,0,0.0
+pooled,always_tool,100,200,123,61.5,632.72,200,100.0,132,66.0
+pooled,adaptive_tool,100,200,125,62.5,517.87,107,53.5,88,44.0

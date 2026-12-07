@@ -1,0 +1,7 @@
+{
+  "completed": 120,
+  "planned": 120,
+  "summed_solve_latency_sec": 166.073,
+  "avg_solve_latency_sec": 1.384,
+  "estimated_600_solve_hours": 0.231
+}
