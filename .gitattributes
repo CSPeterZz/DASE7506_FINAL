@@ -6,3 +6,4 @@
 /archive/** -text
 /formal_analysis.py -text
 /analysis_figures.py -text
+/decimal_prompt_diagnostic.py -text

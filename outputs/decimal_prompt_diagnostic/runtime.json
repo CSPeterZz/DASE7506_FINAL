@@ -1,0 +1,14 @@
+{
+  "fingerprint_verified_with_live_chat_completion": "b13024-2ed8d0971",
+  "verified_gguf_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "verified_llama_cpp_release_asset_sha256": "7eca536aa65ffae82f83f9a5880ba1d72366c239e43fb3a99be3938e3adf591f",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "device": "Vulkan0",
+  "backend": "Vulkan",
+  "host": "127.0.0.1",
+  "port": 8080,
+  "context_size_argument": 4096,
+  "observed_context_per_slot": 4096,
+  "observed_slots": 4,
+  "python_version": "3.14.8"
+}

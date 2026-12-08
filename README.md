@@ -53,6 +53,31 @@ Adaptive Tool used 114.85 fewer tokens per question than Always Tool (paired 95%
 
 V4 correctly recognizes numbers followed by punctuation commas while retaining grouped thousands. This reopens tool access for five GSM-Hard questions that V3 missed. In V4, the matched same-access solutions had identical initial requests, but 5/200 predictions and 3/200 correctness labels differed. The traces do not establish a backend cause.
 
+## Decimal-preservation diagnostic on GSM-Hard
+
+We reran Always Tool on the same 100 GSM-Hard questions under two prompts, for 200 new solutions. The control used the V4 prompt. The treatment added one instruction to preserve exact decimals returned by the calculator and avoid rounding or truncation unless requested. The instruction stays active after the second calculator call. Both arms use the same model, scoring, generation settings and two-call budget. The order is randomized within pairs, with each arm first for 50 questions. These results are reported separately from the formal V4 run.
+
+| Diagnostic measure | Control | Decimal prompt | Paired difference (95% bootstrap CI) |
+|---|---:|---:|---:|
+| Accuracy | 39/100 | 40/100 | +1 pp [−6, +8] |
+| Flagged integer-rounding or truncation errors | 7/100 | 3/100 | −4 pp [−9, +1] |
+
+A rounding or truncation error is flagged when a non-integer calculator observation matches the reference within the V4 scoring tolerance and the incorrect final answer equals that observation rounded half up or truncated toward zero. Seven questions changed from wrong to correct and six changed from correct to wrong (two-sided exact McNemar p = 1.00). The targeted error count fell in this run. The overall accuracy effect remains uncertain.
+
+With the analysis dependencies installed, recompute the diagnostic from the saved records without a model server.
+
+```powershell
+python -B decimal_prompt_diagnostic.py --analyze-only
+```
+
+To generate a fresh pair of diagnostic runs, start the same local model server described below and run the following command. The default destination is `outputs/reproduced_decimal_prompt_diagnostic/`. Use the same command to resume that destination.
+
+```powershell
+python -B decimal_prompt_diagnostic.py
+```
+
+The saved [diagnostic results](outputs/decimal_prompt_diagnostic/) include the [paired predictions and flags](outputs/decimal_prompt_diagnostic/paired_cases.csv), [statistics](outputs/decimal_prompt_diagnostic/summary.json), merged traces, run configuration and recorded runtime metadata. The run configuration retains the original launcher's hash. The summary records the hash of the portable analysis script used to rebuild it.
+
 ## Run a new formal evaluation
 
 The included `data/` directory already contains the checksummed 100 formal pairs. Use it directly for a matched rerun. The inference runner uses the Python standard library. The separate `requirements-lock.txt` records the Python package versions from dataset preparation.
@@ -78,6 +103,7 @@ Rerun the same command to resume that run. The tool budget is two calls, with on
 ```text
 experiment_v4.py                Formal runner and evaluator
 formal_analysis.py              Offline analysis entry point
+decimal_prompt_diagnostic.py    Paired GSM-Hard prompt diagnostic and offline replay
 analysis_figures.py              Figure and LaTeX table generators
 prepare_data.py                  Dataset pairing and sample generation
 test_experiment_v4.py            Routing regression tests
@@ -85,6 +111,7 @@ test_prepare_data.py             Pairing and number extraction tests
 data/                           Frozen inputs, matching audit and manifest
 outputs/formal_v4/               Main V4 run and runtime manifests
 outputs/formal_v4_analysis/      Paper tables, figures and case evidence
+outputs/decimal_prompt_diagnostic/  Paired diagnostic traces, outcomes and configuration
 archive/v3/                     Historical V3 runner, tests and formal results
 archive/development/             Earlier runners, smoke tests and pilot results
 ```
