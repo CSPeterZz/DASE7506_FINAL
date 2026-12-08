@@ -35,3 +35,4 @@ pooled,avg_total_tokens,adaptive_tool,,517.87,488.999875,548.52025,100,200
 pooled,avg_total_tokens,always_tool,no_tool,248.885,193.7095,300.3055,100,200
 pooled,avg_total_tokens,adaptive_tool,no_tool,134.035,84.98,179.651875,100,200
 pooled,avg_total_tokens,adaptive_tool,always_tool,-114.85,-133.245,-96.274875,100,200
+hard_minus_gsm8k,accuracy_gain_interaction_pp,always_tool,no_tool,6.0,-5.0,17.0,100,200

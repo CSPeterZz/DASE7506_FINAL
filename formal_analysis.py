@@ -106,6 +106,24 @@ def bootstrap_table(pairs, rows, iterations, seed):
                     "ci_high": round(float(hi), 6), "n_pairs": len(pairs),
                     "n_questions": len(pairs) * len(versions),
                 })
+
+    # RQ1: subtract the GSM8K tool gain from the GSM-Hard gain within each pair.
+    tool_gains = {
+        version: np.array([
+            rows[pair, version, "always_tool"]["correct"] - rows[pair, version, "no_tool"]["correct"]
+            for pair in pairs
+        ])
+        for version in VERSIONS
+    }
+    interaction = 100 * (tool_gains["hard"] - tool_gains["gsm8k"])
+    lo, hi = np.quantile(interaction[indices].mean(axis=1), [0.025, 0.975])
+    report.append({
+        "dataset": "hard_minus_gsm8k", "metric": "accuracy_gain_interaction_pp",
+        "method": "always_tool", "reference": "no_tool",
+        "estimate": round(float(interaction.mean()), 6), "ci_low": round(float(lo), 6),
+        "ci_high": round(float(hi), 6), "n_pairs": len(pairs),
+        "n_questions": len(pairs) * len(VERSIONS),
+    })
     return report
 
 

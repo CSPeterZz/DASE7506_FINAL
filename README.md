@@ -31,7 +31,7 @@ The analysis reads the saved V4 JSONL and run configuration in `outputs/formal_v
 | `case_examples.md`, `error_cases.csv`, `paired_transitions.csv`, `error_breakdown.csv` | Trace evidence, all paired outcome changes and primary error counts |
 | `figures/`, `table_*.tex` | Vector PDFs, 300-dpi PNGs, LaTeX figure includes and tables |
 
-Each bootstrap draw keeps both question variants and all three methods together. Reported p-values are exploratory and unadjusted. Random routing matches Adaptive access counts within each dataset. On GSM-Hard the budget is 100/100, which fixes every replay assignment to Always Tool.
+Each bootstrap draw keeps both question variants and all three methods together. The RQ1 `hard_minus_gsm8k` row in `paired_bootstrap.csv` subtracts the GSM8K Always Tool minus No Tool accuracy gain from the corresponding GSM-Hard gain. The V4 estimate is +6 percentage points with a 95% interval of [−5, +17]. Reported p-values are exploratory and unadjusted. Random routing matches Adaptive access counts within each dataset. On GSM-Hard the budget is 100/100, which fixes every replay assignment to Always Tool.
 
 ## Formal V4 results
 
